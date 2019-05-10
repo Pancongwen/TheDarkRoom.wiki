@@ -1,5 +1,3 @@
-# Environment Control
-
 This page tell you how to config develop environment.
 
 ## Install miniconda
